@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Saheli 🌸</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#fff0f5,#ffe4e1);
+    min-height:100vh;
+    overflow-x:hidden;
+    text-align:center;
+}
+
+.flower{
+    position:fixed;
+    top:-20px;
+    font-size:24px;
+    animation: fall linear infinite;
+    opacity:0.8;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1{
+    color:#d63384;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    color:#666;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.message{
+    line-height:1.8;
+    color:#444;
+    font-size:1.1rem;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff69b4;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+    margin-top:25px;
+    color:#d63384;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:30px;
+    color:#888;
+}
+</style>
+</head>
+<body>
+
+<div id="flowers"></div>
+
+<div class="container">
+    <div class="card">
+
+        <h1>🌸 Happy Birthday Saheli 🌸</h1>
+
+        <p class="subtitle">
+            Wishing you a day filled with happiness, smiles, and beautiful moments.
+        </p>
+
+        <div class="message">
+            <p>
+                Dear Saheli,
+            </p>
+            <br>
+
+            <p>
+                On your special day, I just wanted to wish you a very Happy Birthday.
+                May this year bring you lots of joy, success, peace, and everything
+                that makes you smile.
+            </p>
+
+            <br>
+
+            <p>
+                Some people make the world a little brighter simply by being in it,
+                and you are one of them.
+            </p>
+
+            <br>
+
+            <p>
+                Enjoy your day, make wonderful memories, and never stop being the
+                amazing person you are.
+            </p>
+        </div>
+
+        <button onclick="showMessage()">
+            Click for a Little Surprise 🌷
+        </button>
+
+        <div id="surprise" class="hidden">
+            Thank you for being you. ✨<br>
+            May all your dreams bloom beautifully, just like these flowers. 🌸
+        </div>
+
+        <div class="footer">
+            Made with good wishes 💐
+        </div>
+
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("surprise").style.display="block";
+}
+
+const flowers = document.getElementById("flowers");
+
+for(let i=0;i<20;i++){
+    let flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = ["🌸","🌷","🌹","💮"][Math.floor(Math.random()*4)];
+    flower.style.left = Math.random()*100 + "vw";
+    flower.style.animationDuration = (5 + Math.random()*8) + "s";
+    flower.style.fontSize = (20 + Math.random()*15) + "px";
+    flowers.appendChild(flower);
+}
+</script>
+
+</body>
+</html>
